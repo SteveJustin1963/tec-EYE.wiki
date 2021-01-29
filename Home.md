@@ -32,8 +32,6 @@ https://www.sparkfun.com/products/retired/10026
 
 https://hackaday.com/2016/11/21/diy-optical-sensor-breakout-board-makes-diy-optical-mouse/
 
-https://hackaday.com/2016/11/21/diy-optical-sensor-breakout-board-makes-diy-optical-mouse/
-
 https://github.com/Tom101222/Adns-3050-Optical-Sensor
 
 https://hackaday.com/2013/04/03/adding-an-optical-mouse-sensor-to-an-autonomous-vehicle/
