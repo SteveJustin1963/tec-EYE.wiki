@@ -9,7 +9,7 @@ The ADNS-2610 is an optical mouse sensor chip and it is designed to track the mo
 ##  iterate
 - For vision perhaps we want to recognise, edges, tone, changes between pixels and apply this to AI or motor control. 
 - the 2610 has some embedded DSP cct to process depth and speed. this feature has been exploited in some drone projects, investigate and apply
-- DIY Microscopy with the Optical Mouse Lens
+- DIY Microscopy with the Optical Mouse Lens, also a drop of water on the lense cover of say iphone or ipad
 - repurpose the micro prisms
 
 
