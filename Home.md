@@ -25,4 +25,5 @@ The ADNS-2610 is an optical mouse sensor chip and it is designed to track the mo
 - https://link.springer.com/chapter/10.1007/978-3-540-89393-6_9
 - https://en.wikipedia.org/wiki/Odometry
 - https://www.youtube.com/watch?v=smxNdfO1eBw
-- 
+- https://alumni.media.mit.edu/~mellis/
+
