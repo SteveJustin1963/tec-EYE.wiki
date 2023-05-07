@@ -37,4 +37,5 @@ All of the above chips are comparable to the ADNS2620 in terms of resolution, fr
 - https://www.sparkfun.com/products/retired/10026
 - https://www.youtube.com/watch?v=smxNdfO1eBw
 - seach for camera module in https://www.aliexpress.com, some for under $2 !
+- https://github.com/Leoneq/adns2610
 
